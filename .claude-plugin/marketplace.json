@@ -1,0 +1,14 @@
+{
+  "name": "feature-research-marketplace",
+  "description": "Feature research skills for Claude Code",
+  "owner": {
+    "name": "Jeroen Zwart"
+  },
+  "plugins": [
+    {
+      "name": "feature-research",
+      "source": "./",
+      "description": "Come up with new features for your project, backed by market research on competitors and users."
+    }
+  ]
+}
