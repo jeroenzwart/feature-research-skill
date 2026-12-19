@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+# feature-research
+
 A Claude Code plugin that comes up with new features for your project, backed by market research.
 
 It reads your project, finds comparable products and competitors and what features they offer, works out who uses your project and what those users struggle with, and writes a prioritised feature report to `docs/feature-research/YYYY-MM-DD-<focus>.md` in your repo.
