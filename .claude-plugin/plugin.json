@@ -1,10 +1,19 @@
 {
   "name": "feature-research",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Come up with new features for your project, backed by market research: competitors and their features, your users and their pain points, and a prioritised feature report.",
   "author": {
     "name": "Jeroen Zwart"
   },
+  "homepage": "https://github.com/jeroenzwart/feature-research-skill",
+  "repository": "https://github.com/jeroenzwart/feature-research-skill",
   "license": "MIT",
-  "keywords": ["features", "market-research", "competitors", "product", "roadmap", "ideation"]
+  "keywords": [
+    "features",
+    "market-research",
+    "competitors",
+    "product",
+    "roadmap",
+    "ideation"
+  ]
 }
