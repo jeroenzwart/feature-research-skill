@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- Deep mode without subagents is defined: the user chooses in the step 3 confirmation between quick mode and a deep run in batches, with the same budget, key prefix and scratchpad rule per batch.
+- At most two follow-up agents per run for user groups with weak evidence.
+- Both entry points read the workflow first and stop if the workflow or the report template cannot be read.
+
 ## 0.3.0
 
 - Evidence rules (core-feature checklist, source keys, snippet marking, weak-evidence threshold) now apply to quick mode too.

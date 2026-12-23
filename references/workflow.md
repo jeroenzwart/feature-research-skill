@@ -49,7 +49,8 @@ Ask which competitors the user already knows or compares themselves with: their 
 - more than one repo: which of them count as the product, because only those fill its column in the matrix;
 - the ticket system you found, with its URL, so the user can confirm it instead of asking where it is; if you found none, ask where feature requests and support tickets live;
 - informal channels you cannot read (chat, Teams, conversations), so the user knows which requests the report misses and can add them;
-- a private project: the privacy rule from step 4 in one line ("I will search with the generic category, without your name"), so the user can name anything else that must stay out.
+- a private project: the privacy rule from step 4 in one line ("I will search with the generic category, without your name"), so the user can name anything else that must stay out;
+- deep mode without subagents: say so and offer the choice from "Without subagents" in step 4, because the run changes before any research starts.
 
 ## 4. Research the market
 
@@ -77,7 +78,7 @@ Start with sources that can usually be fetched: app stores, Trustpilot, marketpl
 - **Core-feature checklist.** Before researching competitors, list the project's core features from the inventory in step 2. Mark each competitor against that list (✓, ~, ✗ or ?, each with a source), then note what it has beyond the list. The matrix then comes straight from the research instead of being reconstructed from prose afterwards.
 - **Source keys.** Every claim from a source gets a short key (S1, S2 … for your own sources) that points to a URL and read date in the source list. Keys survive rewriting; loose URLs get lost or mixed up.
 - **Snippet only.** A claim you only saw in a search snippet, not on the fetched page, is marked "(snippet only)". Your own estimate is labelled as an estimate. This keeps facts and guesses apart for the reader.
-- **Weak evidence.** If a user group has fewer than 3 independent sources, research it further (in deep mode: a focused follow-up agent) or list it explicitly under Open questions. Otherwise the ideas for that group rest on guesses without anyone noticing.
+- **Weak evidence.** If a user group has fewer than 3 independent sources, research it further (in deep mode: a focused follow-up agent, at most two per run) or list it explicitly under Open questions. Otherwise the ideas for that group rest on guesses without anyone noticing.
 - **Out of reach.** Keep a list of sources you could not reach; it goes in the report under Method and limits.
 
 ### Deep mode: parallel subagents
@@ -92,6 +93,8 @@ Give each agent exactly one source-key prefix (A, B, C … for competitor agents
 - user-voice agent: the source hints from "Users and their needs" above, so it doesn't waste calls on blocked sites; pain points and wishes per user group, each with a short quote or paraphrase, the workaround and a source key; per user group, also how strong the evidence is (number of independent sources), so a lopsided picture is visible instead of hidden in the totals.
 
 While they run, do nothing that overlaps with their work. Write each agent's report to a file in your scratchpad or a temporary folder as soon as it arrives: a long run can compress your context before you write the final report, and the agents' detail is then lost. Check their results for claims without a source and drop those.
+
+**Without subagents.** If this environment cannot launch subagents, say so in the step 3 confirmation and let the user choose: switch to quick mode, or run deep yourself. Running deep yourself keeps the deep targets (8–12 competitors and a dedicated user-voice pass). Research in batches of 2–3 competitors, then user voice, each with the budget and the single key prefix an agent would have had, and write each batch's result to a scratchpad file before starting the next, because one context now carries all the research.
 
 ## 5. Analyse
 
